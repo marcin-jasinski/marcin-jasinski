@@ -1,6 +1,6 @@
 ## Hello there! 👋
 
-currently working on MindForge - my Digital Garden project, focused on helping me learn new stuff and organise learning material.
+🔭 Currently working on MindForge - my Digital Garden project, focused on helping me learn new stuff and organise learning material.
 
 <!--
 **marcin-jasinski/marcin-jasinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
