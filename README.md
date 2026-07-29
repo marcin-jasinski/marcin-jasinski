@@ -1,10 +1,10 @@
 ## Hello there! 👋
 
-Currently working on MindForge - my Digital Garden project, focused on helping me learn new stuff and organise learning material.
+Currently working on **MindForge** — my Digital Garden project, focused on helping me learn new stuff and organize learning material.
 
-Worth checking out:
-llm-wiki-okf-demo -> an agentic application that showcases the usage of LLM-Wiki in context of migrating legacy documentation. This was prepared for BRAVE AI Community meetup in Wrocław.
-guitar-map -> project of a website that allows you to see diagrams of scales, chords, arpeggios, etc. in various positions and for a number of guitar tunings. Check it out here: guitar-map.com
+### Worth checking out:
+* **llm-wiki-okf-demo** — An agentic application that showcases the usage of LLM-Wiki in the context of migrating legacy documentation. Prepared for the *BRAVE AI Community* meetup in Wrocław.
+* **guitar-map** — A web application for visualising diagrams of scales, chords, arpeggios, and more across various positions and guitar tunings. Check it out at [guitar-map.com](https://guitar-map.com).
 
 <!--
 **marcin-jasinski/marcin-jasinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
