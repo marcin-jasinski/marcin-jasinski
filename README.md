@@ -1,10 +1,10 @@
 ## Hello there! 👋
 
-Currently working on **MindForge** — my Digital Garden project, focused on helping me learn new stuff and organize learning material.
-
 ### Worth checking out:
+* **pragmatic-skills** — Agent skills that keep the engineer in the loop. Most agent tooling optimises for handing you an answer. These optimise for the opposite: making you produce the answer.
 * **llm-wiki-okf-demo** — An agentic application that showcases the usage of LLM-Wiki in the context of migrating legacy documentation. Prepared for the *BRAVE AI Community* meetup in Wrocław.
 * **guitar-map** — A web application for visualising diagrams of scales, chords, arpeggios, and more across various positions and guitar tunings. Check it out at [guitar-map.com](https://guitar-map.com).
+* **MindForge** — My Digital Garden project, focused on helping me learn new stuff and organize learning material.
 
 <!--
 **marcin-jasinski/marcin-jasinski** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
