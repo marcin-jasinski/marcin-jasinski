@@ -1,6 +1,7 @@
 ## Hello there! 👋
 
 ### Worth checking out:
+* **dark-factory** - A Claude Code plugin that turns an agreed implementation plan (pragmatic-skills) into merged code, working fully autonomously with no human approvals after the plan.
 * **pragmatic-skills** — Agent skills that keep the engineer in the loop. Most agent tooling optimises for handing you an answer. These optimise for the opposite: making you produce the answer.
 * **llm-wiki-okf-demo** — An agentic application that showcases the usage of LLM-Wiki in the context of migrating legacy documentation. Prepared for the *BRAVE AI Community* meetup in Wrocław.
 * **guitar-map** — A web application for visualising diagrams of scales, chords, arpeggios, and more across various positions and guitar tunings. Check it out at [guitar-map.com](https://guitar-map.com).
